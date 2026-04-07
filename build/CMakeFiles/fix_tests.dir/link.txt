@@ -1,0 +1,1 @@
+/Library/Developer/CommandLineTools/usr/bin/c++ -O3 -DNDEBUG -march=native -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/fix_tests.dir/test/test_parser.cpp.o CMakeFiles/fix_tests.dir/test/test_session.cpp.o CMakeFiles/fix_tests.dir/test/test_main.cpp.o -o fix_tests  libfix_core.a

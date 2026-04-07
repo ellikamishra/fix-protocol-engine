@@ -1,0 +1,2 @@
+/Library/Developer/CommandLineTools/usr/bin/ar qc libfix_core.a CMakeFiles/fix_core.dir/src/fix_parser.cpp.o CMakeFiles/fix_core.dir/src/fix_message.cpp.o CMakeFiles/fix_core.dir/src/fix_session.cpp.o CMakeFiles/fix_core.dir/src/fix_engine.cpp.o
+/Library/Developer/CommandLineTools/usr/bin/ranlib libfix_core.a

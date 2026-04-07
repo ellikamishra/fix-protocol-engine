@@ -1,0 +1,7 @@
+/Users/ellikamishra/fix-engine/build/CMakeFiles/fix_core.dir
+/Users/ellikamishra/fix-engine/build/CMakeFiles/fix_simulator.dir
+/Users/ellikamishra/fix-engine/build/CMakeFiles/fix_client.dir
+/Users/ellikamishra/fix-engine/build/CMakeFiles/fix_bench.dir
+/Users/ellikamishra/fix-engine/build/CMakeFiles/fix_tests.dir
+/Users/ellikamishra/fix-engine/build/CMakeFiles/edit_cache.dir
+/Users/ellikamishra/fix-engine/build/CMakeFiles/rebuild_cache.dir

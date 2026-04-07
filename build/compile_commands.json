@@ -1,0 +1,68 @@
+[
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_core.dir/src/fix_parser.cpp.o -c /Users/ellikamishra/fix-engine/src/fix_parser.cpp",
+  "file": "/Users/ellikamishra/fix-engine/src/fix_parser.cpp",
+  "output": "CMakeFiles/fix_core.dir/src/fix_parser.cpp.o"
+},
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_core.dir/src/fix_message.cpp.o -c /Users/ellikamishra/fix-engine/src/fix_message.cpp",
+  "file": "/Users/ellikamishra/fix-engine/src/fix_message.cpp",
+  "output": "CMakeFiles/fix_core.dir/src/fix_message.cpp.o"
+},
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_core.dir/src/fix_session.cpp.o -c /Users/ellikamishra/fix-engine/src/fix_session.cpp",
+  "file": "/Users/ellikamishra/fix-engine/src/fix_session.cpp",
+  "output": "CMakeFiles/fix_core.dir/src/fix_session.cpp.o"
+},
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_core.dir/src/fix_engine.cpp.o -c /Users/ellikamishra/fix-engine/src/fix_engine.cpp",
+  "file": "/Users/ellikamishra/fix-engine/src/fix_engine.cpp",
+  "output": "CMakeFiles/fix_core.dir/src/fix_engine.cpp.o"
+},
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_simulator.dir/src/simulator_main.cpp.o -c /Users/ellikamishra/fix-engine/src/simulator_main.cpp",
+  "file": "/Users/ellikamishra/fix-engine/src/simulator_main.cpp",
+  "output": "CMakeFiles/fix_simulator.dir/src/simulator_main.cpp.o"
+},
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_simulator.dir/src/counterparty_simulator.cpp.o -c /Users/ellikamishra/fix-engine/src/counterparty_simulator.cpp",
+  "file": "/Users/ellikamishra/fix-engine/src/counterparty_simulator.cpp",
+  "output": "CMakeFiles/fix_simulator.dir/src/counterparty_simulator.cpp.o"
+},
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_client.dir/src/client_main.cpp.o -c /Users/ellikamishra/fix-engine/src/client_main.cpp",
+  "file": "/Users/ellikamishra/fix-engine/src/client_main.cpp",
+  "output": "CMakeFiles/fix_client.dir/src/client_main.cpp.o"
+},
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_bench.dir/bench/bench_parser.cpp.o -c /Users/ellikamishra/fix-engine/bench/bench_parser.cpp",
+  "file": "/Users/ellikamishra/fix-engine/bench/bench_parser.cpp",
+  "output": "CMakeFiles/fix_bench.dir/bench/bench_parser.cpp.o"
+},
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_tests.dir/test/test_parser.cpp.o -c /Users/ellikamishra/fix-engine/test/test_parser.cpp",
+  "file": "/Users/ellikamishra/fix-engine/test/test_parser.cpp",
+  "output": "CMakeFiles/fix_tests.dir/test/test_parser.cpp.o"
+},
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_tests.dir/test/test_session.cpp.o -c /Users/ellikamishra/fix-engine/test/test_session.cpp",
+  "file": "/Users/ellikamishra/fix-engine/test/test_session.cpp",
+  "output": "CMakeFiles/fix_tests.dir/test/test_session.cpp.o"
+},
+{
+  "directory": "/Users/ellikamishra/fix-engine/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/ellikamishra/fix-engine/include -O3 -DNDEBUG -march=native -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk -o CMakeFiles/fix_tests.dir/test/test_main.cpp.o -c /Users/ellikamishra/fix-engine/test/test_main.cpp",
+  "file": "/Users/ellikamishra/fix-engine/test/test_main.cpp",
+  "output": "CMakeFiles/fix_tests.dir/test/test_main.cpp.o"
+}
+]
